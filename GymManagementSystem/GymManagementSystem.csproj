@@ -11,14 +11,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="Forms\FrmTrainers.cs," />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Compile Include="Forms\FrmTrainers.cs," />
-  </ItemGroup>
-
-  <ItemGroup>
     <PackageReference Include="DevExpress.Win.Design" Version="26.2.*" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.16" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.16">
@@ -29,6 +21,10 @@
 
   <ItemGroup>
     <Folder Include="Business\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Forms\FrmTrainers.cs" />
   </ItemGroup>
 
 </Project>
