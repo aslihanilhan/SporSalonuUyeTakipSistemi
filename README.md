@@ -33,5 +33,8 @@ git clone [https://github.com/aslihanilhan/SporSalonuUyeTakipSistemi.git](https:
 
 İndirdiğiniz klasördeki `GymManagementSystem.slnx` dosyasını Visual Studio ile açıp **F5** tuşuna basarak çalıştırabilirsiniz.
 
+## 📄 Final Raporu
+- [SporSalonu_NTP_Rapor.pdf](SporSalonu_NTP_Rapor.pdf)
+
 ## 👤 Geliştirici
 - **Aslıhan İlhan** — [GitHub](https://github.com/aslihanilhan)
